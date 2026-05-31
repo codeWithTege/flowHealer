@@ -7,7 +7,19 @@
   --color-subtle: var(--bg-subtle);
   --color-border: var(--border-default);
   --color-border-subtle: var(--border-subtle);
+  --color-card: var(--bg-elevated);
+  --color-card-foreground: var(--text-primary);
+  --color-destructive: var(--state-error);
+  --color-destructive-foreground: var(--text-primary);
+  --color-foreground: var(--text-primary);
+  --color-input: var(--border-default);
+  --color-muted-foreground: var(--text-muted);
+  --color-popover: var(--bg-elevated);
+  --color-popover-foreground: var(--text-primary);
   --color-primary: var(--text-primary);
+  --color-primary-foreground: var(--bg-base);
+  --color-ring: var(--accent-primary);
+  --color-secondary-foreground: var(--text-primary);
   --color-secondary: var(--text-secondary);
   --color-muted: var(--text-muted);
   --color-faint: var(--text-faint);
@@ -40,6 +52,8 @@
   --state-error: #ff4d4f;
   --state-success: #34d399;
   --state-warning: #fbbf24;
+  --secondary: #111114;
+  --foreground: #f0f0f4;
 }
 
 body {
