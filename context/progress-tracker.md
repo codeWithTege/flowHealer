@@ -13,6 +13,7 @@ Update this file whenever the current phase, active feature, or implementation s
 ## Completed
 
 - Design System & UI Primitives (01-design-system.md) — shadcn/ui initialized, 7 components installed, dark theme tokens in globals.css, cn() utility created, lucide-react installed
+- Editor Chrome (02-editor-chrome.md) — navbar with sidebar toggle, floating project sidebar with tabs, dialog pattern ready
 
 ## In Progress
 
