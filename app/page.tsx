@@ -1,7 +1,23 @@
-export default function Home() {
+"use client"
+
+import { useState } from "react"
+import { EditorNavbar } from "@/components/editor/editor-navbar"
+import { ProjectSidebar } from "@/components/editor/project-sidebar"
+
+export default function EditorPage() {
+  const [sidebarOpen, setSidebarOpen] = useState(false)
+
   return (
-    <div className="flex items-center justify-center min-h-screen">
-      <h1 className="text-4xl font-bold">FlowHealer</h1>
+    <div className="flex h-screen flex-col bg-base">
+      <EditorNavbar
+        sidebarOpen={sidebarOpen}
+        onToggleSidebar={() => setSidebarOpen(prev => !prev)}
+      />
+      <ProjectSidebar
+        isOpen={sidebarOpen}
+        onClose={() => setSidebarOpen(false)}
+      />
+      <main className="flex-1 pt-12" />
     </div>
-  );
+  )
 }
