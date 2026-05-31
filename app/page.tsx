@@ -11,7 +11,7 @@ export default function EditorPage() {
     <div className="flex h-screen flex-col bg-base">
       <EditorNavbar
         sidebarOpen={sidebarOpen}
-        onToggleSidebar={() => setSidebarOpen(!sidebarOpen)}
+        onToggleSidebar={() => setSidebarOpen(prev => !prev)}
       />
       <ProjectSidebar
         isOpen={sidebarOpen}

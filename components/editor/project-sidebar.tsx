@@ -14,6 +14,8 @@ function ProjectSidebar({ isOpen, onClose }: ProjectSidebarProps) {
   return (
     <div
       data-slot="project-sidebar"
+      aria-hidden={!isOpen}
+      inert={!isOpen}
       className={cn(
         "fixed inset-y-0 left-0 z-40 flex w-64 flex-col border-r border-border bg-surface pt-12 transition-transform duration-200",
         isOpen ? "translate-x-0" : "-translate-x-full"
