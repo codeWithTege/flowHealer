@@ -12,6 +12,7 @@ interface EditorNavbarProps {
 function EditorNavbar({ sidebarOpen, onToggleSidebar }: EditorNavbarProps) {
   return (
     <header
+      data-slot="editor-navbar"
       className={cn(
         "flex h-12 shrink-0 items-center border-b border-border bg-surface px-2"
       )}
